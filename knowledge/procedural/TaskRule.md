@@ -47,7 +47,7 @@
 
 ### 4.1 시작
 
-`uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit task start <작업 ID>`가 2·3단계를 한다([기록 명령](VerificationTools.md#19-기록-명령)). 명령을 쓸 수 없으면 손으로 한다.
+`uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit task start <작업 ID>`가 2·3단계를 한다([기록 명령](VerificationTools.md#19-기록-명령)). 명령을 쓸 수 없으면 손으로 한다.
 
 1. [작업 브랜치](PullRequestRule.md#1-브랜치)를 만든다(병합되지 않은 가장 최근 작업 브랜치 또는 `main`에서). [PR 단위](PullRequestRule.md#6-pr-단위)가 마일스톤이고 그 마일스톤의 브랜치가 이미 있으면 그 브랜치에서 이어 한다. 실행 환경이 정해 준 브랜치(예: 클라우드 세션의 `claude/…`)에서만 push할 수 있으면 새 브랜치를 만들지 않고 그 브랜치에서 한다([PR 규칙의 브랜치](PullRequestRule.md#1-브랜치)).
 2. 로드맵(또는 이슈)에서 해당 줄을 `[ ]`에서 `[~]`로 바꾼다.
@@ -65,7 +65,7 @@
 
 ### 4.3 완료
 
-완료는 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit task done <작업 ID> --result <결과> --facts <사실·결정 목록 절차> --canon <정본 병합>`이 1~6단계를 한다. 일괄 검사를 돌려 통과해야 옮기고, 그 마일스톤이 닫히면 [4.7 보관](#47-완료-기록-보관)도 한다. 커밋과 PR(7단계)은 따로 한다.
+완료는 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit task done <작업 ID> --result <결과> --facts <사실·결정 목록 절차> --canon <정본 병합>`이 1~6단계를 한다. 일괄 검사를 돌려 통과해야 옮기고, 그 마일스톤이 닫히면 [4.7 보관](#47-완료-기록-보관)도 한다. 커밋과 PR(7단계)은 따로 한다.
 
 1. [검증 도구](VerificationTools.md)를 모두 통과시킨다.
 2. 진행 중 항목을 [완료](../episodic/Done.md)의 맨 위로 옮기고 완료일·결과·검증 결과를 채운다. 줄은 고치거나 빼지 않고 덧붙이기만 한다.
@@ -77,7 +77,7 @@
 
 ### 4.4 취소와 이관
 
-- 진행 중 기록과 하지 않기로 한 태스크의 줄은 지우지 않는다. 취소(`uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit task cancel <작업 ID> --reason <사유>`)로 줄 끝에 `(취소)`를 붙여 `[x]`로 바꾸고, 기록을 완료로 옮겨 사유를 적는다.
+- 진행 중 기록과 하지 않기로 한 태스크의 줄은 지우지 않는다. 취소(`uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit task cancel <작업 ID> --reason <사유>`)로 줄 끝에 `(취소)`를 붙여 `[x]`로 바꾸고, 기록을 완료로 옮겨 사유를 적는다.
 - 이슈를 다른 작업이 처리하면(로드맵 태스크로 옮기거나 진행 중인 다른 작업 안에서) 이슈 아래에 `- 연결 작업: <작업 ID>`를 적는다. 그 이슈는 자기 기록을 두지 않고 상태를 연결 작업과 같게 맞추며, 처리 내역은 연결 작업 기록에 적고 그 `관련 이슈` 필드에 이슈 ID를 적는다.
 
 ### 4.5 기록 보존
@@ -106,7 +106,7 @@
 
 **처리**
 
-명령으로는 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit issue add <제목> --light <결과>`로 등록하고, 끝나면 `issue done <이슈 ID>`로 닫는다.
+명령으로는 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit issue add <제목> --light <결과>`로 등록하고, 끝나면 `issue done <이슈 ID>`로 닫는다.
 
 1. 이슈 줄을 `[ ]`로 등록하고, 아래에 `  - 경량: <결과 한 줄>` 줄을 둔다. 결과는 무엇을 어떻게 고쳤는지 한 문장으로 적는다.
 2. 작업을 하고 [검증 도구](VerificationTools.md)를 통과시킨다.
@@ -172,7 +172,7 @@ uvx --from <설정의 source>@v<새 버전> projinit upgrade
 
 ### 4.11 자율 실행
 
-자율 실행 기록은 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit run start <시작 태스크> <끝>`, `run stop --reason <이유>`, `run resume`, `run end`로 쓴다.
+자율 실행 기록은 `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit run start <시작 태스크> <끝>`, `run stop --reason <이유>`, `run resume`, `run end`로 쓴다.
 
 사용자가 맡긴 일을 에이전트가 사용자에게 돌아오지 않고 이어 가는 범위를 자율 실행 범위라고 한다.
 
@@ -211,9 +211,9 @@ uvx --from <설정의 source>@v<새 버전> projinit upgrade
 - 적는 사건: 사용자 요청(방향을 바꾸거나 새 일을 시키는 요청), 사용자 결정, 맡김, 보고, 수락, 반려, 사용자에게 올림(사용자의 답이 필요함), 사용자에게 알림(리드가 정한 것을 알림, 답을 기다리지 않음). "진행해", "그래" 같은 단순 승인은 적지 않는다.
 - 사건은 한두 문장으로 요약해 적고, 사용자 입력 원문을 옮기지 않는다.
 - 주체 이름은 `사용자`, `리드`(사용자와 대화하는 메인 세션. 팀을 쓰지 않아도 그렇게 부른다), 작업자 이름이다.
-- 사건은 그것이 생긴 때 **진행 중인 마일스톤**(`[~]` 태스크가 있는 마일스톤, 없으면 가장 최근에 시작한 태스크의 마일스톤, 같은 날이면 그 모두)의 사건 기록(`Events-M<n>.md`)에 적는다. 다른 마일스톤의 일에 관한 사건도 그렇다. 어느 마일스톤 진행 중에 일이 시작됐는지가 더 중요하기 때문이다.
+- 사건은 그것이 생긴 때 **진행 중인 마일스톤**(`[~]` 태스크가 있는 마일스톤, 없으면 가장 최근에 시작한 태스크의 마일스톤, 같은 날이면 그 모두)의 사건 기록(`Events-M<n>.md`)에 적는다. 다른 마일스톤의 일도 그렇다. 시작된 때가 더 중요하기 때문이다. 다만 시작 전인 뒤 마일스톤 작업의 사건은 그 기록에 적는다.
 - 사건은 덧붙이기만 한다. 잘못 적었으면 고치지 않고 바로잡는 새 사건을 적는다. 링크 대상만은 고칠 수 있다([4.5 기록 보존](#45-기록-보존)).
-- 형식은 [6.10](#610-사건-기록), 절차는 `events` skill([4.16](#416-절차-skill))이다. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit event add <종류> <요약> --task <작업 ID>`가 마일스톤과 번호를 정해 적고 만든 사건 ID를 알려 준다.
+- 형식은 [6.10](#610-사건-기록), 절차는 `events` skill([4.16](#416-절차-skill))이다. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit event add <종류> <요약> --task <작업 ID>`가 마일스톤과 번호를 정해 적고 만든 사건 ID를 알려 준다.
 
 ### 4.15 사실·결정 목록
 
@@ -223,7 +223,7 @@ uvx --from <설정의 source>@v<새 버전> projinit upgrade
 - 작업을 완료할 때 결정 사항에서 고르고, 사용자가 밝힌 선호는 생긴 때 바로 올린다. 근거에는 사건 ID나 작업 ID를 적고, 선호에는 사건 ID가 있어야 한다.
 - 작업을 시작할 때와 보고를 검토할 때 유효한 항목을 읽는다.
 - 바뀌면 옛 항목을 고치거나 지우지 않고, 새 항목을 더해 옛 항목의 상태만 `대체됨, S<새 번호>`로 바꾼다. 언제부터 무엇이 참이었는지가 남는다.
-- 형식은 [6.11](#611-사실결정-목록), 절차는 `facts` skill([4.16](#416-절차-skill))이다. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.15.0 projinit fact add`가 새 항목을, `fact replace`가 대체를 쓴다.
+- 형식은 [6.11](#611-사실결정-목록), 절차는 `facts` skill([4.16](#416-절차-skill))이다. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v0.16.0 projinit fact add`가 새 항목을, `fact replace`가 대체를 쓴다.
 
 ### 4.16 절차 skill
 
@@ -419,7 +419,7 @@ ProjInit 자체의 문제(공통 검사기·규칙·갱신)가 되풀이되면 P
 - `날짜`(`YYYY-MM-DD`), `작업`(로드맵이나 이슈에 있는 작업 ID), `주체`(`<누가> → <누구에게>`)가 있어야 한다. `근거`(링크)는 넣어도 된다. 사용자가 규칙과 다르게 정했거나 규칙 때문에 우회한 사건에는 `규칙`(규칙 항목 ID `<규칙 문서 이름>#<절 번호>`, 예: `TaskRule#4.10`)을 적는다. 규칙 후보를 고르는 근거가 된다.
 - `반려`에는 `반려 기준`과 `고칠 점`이 있어야 한다. 반려 기준은 `보고 충돌`(다른 보고와 충돌), `지나치게 구체적`(요청보다), `지나치게 넓음`(요청보다 넓음), `결정 충돌`(기존 결정과 충돌), `근거 없음`(검사 결과나 바꾼 파일이 없음), `완료 조건 미달` 중 하나다.
 - 문서 이름은 `Events-M<n>.md`이고 마일스톤 n이 로드맵에 있어야 한다.
-- 마지막 커밋(`HEAD`)에 없던 새 사건은 지금 진행 중인 마일스톤([4.14](#414-사건-기록))의 사건 기록에 있어야 한다.
+- 마지막 커밋(`HEAD`)에 없던 새 사건은 [4.14](#414-사건-기록)대로 고른 사건 기록에 있어야 한다.
 - `HEAD`에 있던 사건은 같은 문서에 모든 줄이 그대로 있어야 한다([6.5](#65-기록-보존-검사)처럼 비교).
 - 진행 중·완료 기록의 결정 사항에 새로 더한 줄에 `사용자 결정`이 있으면 있는 사건 ID(`E<n>`)를 함께 적어야 한다.
 
