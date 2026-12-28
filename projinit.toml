@@ -1,7 +1,7 @@
 # ProjInit 검사기 설정. 형식은 knowledge/procedural/VerificationTools.md 11절에 있다.
 
 [projinit]
-version = "0.16.0"
+version = "1.0.0"
 source = "git+https://github.com/qazcdesnu/ProjInit"
 # 쓰는 코딩 에이전트: claude(Claude Code), codex(Codex). 바꾸면 init --refresh-common을 실행한다.
 agents = ["claude"]
