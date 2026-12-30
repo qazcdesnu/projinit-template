@@ -7,7 +7,7 @@ description: 지난 결정(사실·결정 목록)과 사건, 작업 기록을 me
 
 1. knowledge/semantic/Facts.md가 있으면 `상태: 유효`인 항목을 모두 읽는다. 지금 유효한 결정과 선호다.
 2. 찾을 것을 낱말 2~4개로 정한다. 작업 ID, 기능 이름, 파일 이름처럼 기록에 그대로 나올 말을 고른다.
-3. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v1.1.0 projinit memory search "<낱말>"`로 찾는다. 결정만 필요하면 `--kind semantic`, 있었던 일이면 `--kind episodic`을 붙인다. 바뀌기 전 결정까지 보려면 `--all`을 붙인다.
+3. `uvx --from git+https://github.com/qazcdesnu/ProjInit@v1.2.0 projinit memory search "<낱말>"`로 찾는다. 결정만 필요하면 `--kind semantic`, 있었던 일이면 `--kind episodic`을 붙인다. 바뀌기 전 결정까지 보려면 `--all`을 붙인다.
 4. 원하는 것이 없으면 같은 뜻의 다른 말(예: 비용과 유료, 반려와 거절)이나 더 짧은 말로 바꿔 다시 찾는다. 검색은 조사를 뗀 말도 찾지만, 뜻이 같은 다른 말이나 어미가 바뀐 동사(`쓰나`와 `쓰고`)는 찾지 못한다.
 5. 결과에 나온 `<파일>:<줄>`을 열어 원문을 읽는다. 검색 결과의 한 줄만 보고 판단하지 않는다.
 6. 점검한다. 찾은 결정이 `대체됨`이면 대체한 항목을 읽고 그것을 쓴다. 설계·규칙 문서가 유효한 결정과 어긋나 보이면 고치지 말고 사용자에게 알린다.
